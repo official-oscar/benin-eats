@@ -1,0 +1,14 @@
+[
+  {"id":1,"name":"New Benin Market","type":"Market","area":"New Benin","whatToBuy":"Yam, rice, pepper, palm oil, crayfish","bestDays":"Mon - Sat","priceLevel":"Low","notes":"Best for bulk buying."},
+  {"id":2,"name":"Oba Market","type":"Market","area":"Ring Road","whatToBuy":"Fresh fish, meat, vegetables, spices","bestDays":"Daily","priceLevel":"Low","notes":"Central, busy on Saturdays."},
+  {"id":3,"name":"Ekiosa Market","type":"Market","area":"Ekiosa","whatToBuy":"Fruits, garri, beans, household items","bestDays":"Mon - Sat","priceLevel":"Low","notes":"Good prices for fruits."},
+  {"id":4,"name":"Ugbowo Market","type":"Market","area":"Ugbowo","whatToBuy":"Student-friendly foodstuff, provisions","bestDays":"Daily","priceLevel":"Low","notes":"Close to UNIBEN area."},
+  {"id":5,"name":"Ring Road Eateries","type":"Eatery","area":"Ring Road","whatToBuy":"Amala, pounded yam, pepper soup","bestDays":"Daily","priceLevel":"Medium","notes":"Many local restaurants in one area."},
+  {"id":6,"name":"Chicken Republic - Sapele Road","type":"Eatery","area":"Sapele Road","whatToBuy":"Fried chicken, rice, shawarma","bestDays":"Daily","priceLevel":"Medium","notes":"Good for quick meals."},
+  {"id":7,"name":"Mama Put - Akpakpava","type":"Street Food","area":"Akpakpava","whatToBuy":"Jollof rice, ofe akwu, fried yam","bestDays":"Mon - Sat","priceLevel":"Low","notes":"Famous local spot, go early."},
+  {"id":8,"name":"Ugbowo Suya Spot","type":"Street Food","area":"Ugbowo","whatToBuy":"Suya, grilled chicken, pepper","bestDays":"Evenings","priceLevel":"Low","notes":"Best at night."},
+  {"id":9,"name":"Uselu Market","type":"Market","area":"Uselu","whatToBuy":"Vegetables, yam, plantain","bestDays":"Mon - Sat","priceLevel":"Low","notes":"Less crowded than Oba."},
+  {"id":10,"name":"Edaiken Market","type":"Market","area":"Edaiken","whatToBuy":"Fresh produce, meat","bestDays":"Mon - Sat","priceLevel":"Low","notes":"Good for morning shopping."},
+  {"id":11,"name":"Domino's - GRA","type":"Eatery","area":"GRA","whatToBuy":"Pizza, chicken wings","bestDays":"Daily","priceLevel":"High","notes":"For treats / group hangouts."},
+  {"id":12,"name":"Oliha Market","type":"Market","area":"Oliha","whatToBuy":"Beans, rice, oil, provisions","bestDays":"Mon - Sat","priceLevel":"Low","notes":"Good for monthly shopping."}
+]
