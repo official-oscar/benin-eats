@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benin Eats | WDD 330</title>
+<meta name="description" content="Benin Eats - Find recipes, nutrition, substitutes, markets in Benin City, meal planner and shopping list.">
+<link rel="stylesheet" href="styles/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div class="top"><div class="logo">🍲 Benin <span>Eats</span></div><div class="student">Osarugue Uwagboe • WDD 330</div></div>
+  <nav aria-label="Main navigation">
+    <button class="active" data-page="home">Home</button>
+    <button data-page="planner">Planner</button>
+    <button data-page="shopping">Shopping List</button>
+    <button data-page="spots">Benin Spots</button>
+    <button data-page="favorites">Favorites ❤️</button>
+  </nav>
+</header>
+
+<main>
+  <section id="page-home" class="page">
+    <h1>What will you eat today?</h1>
+    <p class="muted">Search a dish or ingredient like rice, yam, or chicken.</p>
+    <div class="searchRow">
+      <input id="searchInput" type="search" placeholder="Search e.g. rice, chicken, yam..." aria-label="Search recipes">
+      <button class="btn" id="searchBtn">Search</button>
+      <button class="btn2" id="randomBtn">🎲 Surprise Me</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+    <p id="status" class="muted" aria-live="polite">Loading popular recipes...</p>
+    <div class="grid" id="results"></div>
+    <p class="muted">Recent searches: <span id="recentList">none yet</span></p>
+  </section>
+
+  <section id="page-detail" class="page hidden">
+    <button class="btn2" data-page="home">← Back</button>
+    <div id="detail"></div>
+  </section>
+
+  <section id="page-planner" class="page hidden">
+    <h2>Weekly Meal Planner</h2>
+    <p class="muted">Add meals from Home → View → Add to Plan.</p>
+    <div id="plannerList"></div>
+    <button class="btn" id="clearPlannerBtn">Clear Whole Week</button>
+    <button class="btn2" data-page="shopping">Go to Shopping List →</button>
+  </section>
+
+  <section id="page-shopping" class="page hidden">
+    <h2>Shopping List</h2>
+    <p class="muted">Built automatically from your planner. Check items as you shop at New Benin or Oba Market.</p>
+    <div class="searchRow"><input id="customItem" placeholder="Add custom item e.g. pepper"><button class="btn" id="addCustomBtn">Add</button></div>
+    <div id="shoppingList" class="panel"></div>
+    <br><button class="btn" id="printBtn">🖨️ Print List</button>
+    <button class="btn2" id="clearCheckedBtn">Clear Checked</button>
+  </section>
+
+  <section id="page-spots" class="page hidden">
+    <h2>Benin Markets & Food Spots</h2>
+    <div class="chips">
+      <button class="chip active" data-spot="All">All</button>
+      <button class="chip" data-spot="Market">Markets</button>
+      <button class="chip" data-spot="Eatery">Eateries</button>
+      <button class="chip" data-spot="Street Food">Street Food</button>
+    </div>
+    <div id="spotsList"></div>
+  </section>
+
+  <section id="page-favorites" class="page hidden">
+    <h2>Your Favorites</h2>
+    <div class="grid" id="favGrid"></div>
+  </section>
+</main>
+
+<footer>Benin Eats • TheMealDB API • Spoonacular API • localStorage • WDD 330 Final Project</footer>
+
+<script src="scripts/api-mealdb.js"></script>
+<script src="scripts/api-spoonacular.js"></script>
+<script src="scripts/favorites.js"></script>
+<script src="scripts/planner.js"></script>
+<script src="scripts/shoppingList.js"></script>
+<script src="scripts/main.js"></script>
+</body>
+</html>
